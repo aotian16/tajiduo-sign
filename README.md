@@ -46,6 +46,17 @@ TGD_PHONE=手机号 TGD_PASSWORD=密码 python3 tajiduo_sign.py
 - 青龙未配置通知渠道时，Bark 直推保证能收到
 - 本地运行：无 QLAPI 时自动降级为 Bark（需 `TGD_BARK_KEY`）
 
+## 参考项目
+
+本脚本的接口协议参考了以下开源项目（感谢原作者）：
+
+| 项目 | 用途 |
+|---|---|
+| [SkyBlue997/tjd-daily](https://github.com/SkyBlue997/tjd-daily) | 自动登录流程（laohu 账号系统 + BBS token 换取）、H5 头游戏签到 |
+| [pynickle/koishi-plugin-tgd-sign](https://github.com/pynickle/koishi-plugin-tgd-sign) | ds 签名算法、refreshToken 刷新流程 |
+
+> 接口可能随 App 版本更新而变化，如遇失效可参考上述项目的最新实现或重新抓包对比。
+
 ## 免责声明
 
 本脚本仅用于学习交流，请勿用于商业用途。
